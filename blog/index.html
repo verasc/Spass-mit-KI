@@ -1,0 +1,37 @@
+---
+layout: default
+title: Blog
+seo_title: "Blog – KI im Arbeitsalltag | Vera Schiecke"
+description: "Praxisnahe Artikel von Vera Schiecke zu Microsoft 365 Copilot, Gemini und KI im Arbeitsalltag: Anleitungen, Prompts zum Kopieren und ehrliche Tests."
+---
+<section class="t-hero">
+  <div class="t-hero-inner">
+    <div class="section-eyebrow">Blog</div>
+    <h1 class="t-hero-claim">KI im Arbeitsalltag</h1>
+    <p class="t-hero-body">Anleitungen, Prompts zum Kopieren und ehrliche Tests mit Copilot und Gemini. Aus meinen Trainings und meinem eigenen Arbeitsalltag.</p>
+  </div>
+</section>
+
+<section class="blog-list" aria-label="Beiträge">
+  {%- if site.posts.size > 0 %}
+  <div class="blog-grid">
+    {%- for post in site.posts %}
+    <article class="blog-card">
+      <a href="{{ post.url }}">
+        {%- if post.image %}
+        <img src="{{ post.url }}{{ post.image }}" alt="{{ post.image_alt | escape }}" width="1600" height="529"{% unless forloop.first %} loading="lazy"{% endunless %}>
+        {%- endif %}
+        <div class="blog-card-body">
+          <time class="blog-card-date" datetime="{{ post.date | date: '%Y-%m-%d' }}">{% include datum.html date=post.date %}</time>
+          <h2 class="blog-card-title">{{ post.title }}</h2>
+          <p class="blog-card-text">{{ post.description }}</p>
+          <span class="blog-card-more">Weiterlesen →</span>
+        </div>
+      </a>
+    </article>
+    {%- endfor %}
+  </div>
+  {%- else %}
+  <p class="blog-empty">Hier erscheinen bald die ersten Beiträge.</p>
+  {%- endif %}
+</section>

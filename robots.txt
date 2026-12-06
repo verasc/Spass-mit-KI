@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vera-schiecke.de/sitemap.xml

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+{%- assign seitentitel = page.title | append: " | vera-schiecke.de" -%}
+{%- if page.seo_title %}{% assign seitentitel = page.seo_title %}{% endif %}
+<title>{{ seitentitel }}</title>
+<meta name="description" content="{{ page.description | default: site.description | escape }}">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<link rel="icon" type="image/svg+xml" href="/spassmitki_logo1.svg">
+<link rel="alternate" type="application/atom+xml" title="Blog von Vera Schiecke" href="/feed.xml">
+<link rel="preload" href="/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/blog.css">
+{%- if page.og_image %}
+{%- assign og_bild = page.url | append: page.og_image | absolute_url -%}
+{%- else %}
+{%- assign og_bild = "/vera-foto-v2.webp" | absolute_url -%}
+{%- endif %}
+<meta property="og:locale" content="de_DE">
+<meta property="og:site_name" content="Vera Schiecke">
+<meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
+<meta property="og:title" content="{{ page.title | escape }}">
+<meta property="og:description" content="{{ page.description | default: site.description | escape }}">
+<meta property="og:url" content="{{ page.url | absolute_url }}">
+<meta property="og:image" content="{{ og_bild }}">
+{%- if page.og_image %}
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+{%- endif %}
+{%- if page.layout == 'post' %}
+<meta property="article:published_time" content="{{ page.date | date_to_xmlschema }}">
+<meta property="article:modified_time" content="{{ page.updated | default: page.date | date_to_xmlschema }}">
+<meta property="article:author" content="{{ site.author.name }}">
+{%- endif %}
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ page.title | escape }}">
+<meta name="twitter:description" content="{{ page.description | default: site.description | escape }}">
+<meta name="twitter:image" content="{{ og_bild }}">
+{%- if page.image_alt %}
+<meta name="twitter:image:alt" content="{{ page.image_alt | escape }}">
+{%- endif %}
+</head>
+<body>
+
+<header>
+  <nav>
+    <div class="nav-inner">
+      <a href="/" class="nav-logo">Vera Schiecke<span class="dot">.</span></a>
+      <ul class="nav-links">
+        <li><a href="/trainings.html" class="nav-plain">Trainings</a></li>
+        <li><a href="/blog/"{% if page.url == '/blog/' %} aria-current="page"{% endif %}>Blog</a></li>
+        <li><a href="/#kontakt" class="nav-cta">Kontakt</a></li>
+      </ul>
+    </div>
+  </nav>
+</header>
+
+<main>
+{{ content }}
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="footer-logo">Vera Schiecke<span style="color: var(--maj-glow);">.</span></div>
+      <div class="footer-sub">KI-Trainerin und Diplom-Psychologin</div>
+      <div class="footer-sub">Berlin · vera-schiecke.de</div>
+    </div>
+    <div class="footer-cols">
+      <div class="footer-col">
+        <div class="footer-col-title">Angebot</div>
+        <a href="/trainings.html">Alle Trainings</a>
+        <a href="/blog/">Blog</a>
+      </div>
+      <div class="footer-col">
+        <div class="footer-col-title">Kontakt</div>
+        <a href="https://www.linkedin.com/in/vera-schiecke" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:kontakt@vera-schiecke.de">E-Mail</a>
+        <a href="/#kontakt">Erstgespräch anfragen</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© {{ site.time | date: "%Y" }} Vera Schiecke</span>
+    <span><a href="/impressum.html" style="color:var(--muted-light);text-decoration:none;">Impressum</a> · <a href="/datenschutz.html" style="color:var(--muted-light);text-decoration:none;">Datenschutz</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
