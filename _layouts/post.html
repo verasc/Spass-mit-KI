@@ -20,6 +20,7 @@ layout: default
   <div class="post-body">
 {{ content }}
   </div>
+  {%- if page.workshop %}{% include workshop-angebot.html id=page.workshop %}{% endif %}
 
   {%- if variante == "a" %}
   <aside class="author-box" aria-label="Über die Autorin">

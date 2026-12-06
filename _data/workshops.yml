@@ -1,0 +1,25 @@
+# Workshop-Angebote, die unter Blogartikeln erscheinen können.
+# Im Artikel im Kopfbereich eintragen:  workshop: copilot-powerpoint
+copilot-powerpoint:
+  label: Inhouse-Workshop
+  titel: Copilot in PowerPoint
+  unterzeile: "In zwei Stunden vom ersten Prompt zur fertigen Präsentation im eigenen Design."
+  text: >-
+    Ich zeige deinem Team live an euren eigenen Folien, wie Copilot in PowerPoint
+    verlässlich mitarbeitet: von der ersten Präsentation über das Umbauen alter
+    Folien bis zur Kontrolle der Ergebnisse.
+  themen:
+    - Präsentationen mit Copilot erstellen und überarbeiten
+    - Alte Folien mit dem Markenkit in die neue Vorlage bringen
+    - Prompts, die in PowerPoint verlässlich funktionieren
+    - Folienmaster so aufbauen, dass Copilot ihn versteht
+    - Ergebnisse prüfen und gezielt nachbessern
+  fakten:
+    - [Dauer, "2 Stunden"]
+    - [Format, "Inhouse, vor Ort oder online"]
+    - [Für wen, "Teams, die Copilot in PowerPoint nutzen"]
+  preis: Angebot auf Anfrage
+  preis_hinweis: passend zu Teamgröße und Format
+  button: Workshop anfragen
+  mail_betreff: "Anfrage Inhouse-Workshop Copilot in PowerPoint"
+  mail_text: "Hallo Vera,\n\nich interessiere mich für einen Inhouse-Workshop \"Copilot in PowerPoint\" (2 Stunden).\n\nUnternehmen:\nAnzahl Teilnehmende:\nVor Ort oder online:\nWunschzeitraum:\n\nViele Grüße\n"

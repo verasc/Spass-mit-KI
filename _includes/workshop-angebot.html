@@ -1,0 +1,30 @@
+{%- assign w = site.data.workshops[include.id] -%}
+{%- if w %}
+<section class="ws-box" aria-label="{{ w.label }}: {{ w.titel }}">
+  <div class="ws-main">
+    <div class="ws-label">{{ w.label }}</div>
+    <h2 class="ws-titel">{{ w.titel }}</h2>
+    <p class="ws-sub">{{ w.unterzeile }}</p>
+    <p class="ws-text">{{ w.text }}</p>
+    <div class="ws-mini">Themen</div>
+    <ul class="ws-liste">
+      {%- for t in w.themen %}
+      <li>{{ t }}</li>
+      {%- endfor %}
+    </ul>
+  </div>
+  <div class="ws-side">
+    <dl class="ws-fakten">
+      {%- for f in w.fakten %}
+      <dt>{{ f[0] }}</dt><dd>{{ f[1] }}</dd>
+      {%- endfor %}
+    </dl>
+    <div class="ws-preis">
+      <span class="ws-preis-value">{{ w.preis }}</span>
+      <span class="ws-preis-note">{{ w.preis_hinweis }}</span>
+    </div>
+    <a class="btn ws-btn" href="mailto:kontakt@vera-schiecke.de?subject={{ w.mail_betreff | uri_escape | replace: '&', '%26' }}&amp;body={{ w.mail_text | uri_escape | replace: '&', '%26' }}">{{ w.button }}</a>
+    <p class="ws-hinweis">Unverbindlich. Öffnet dein Mailprogramm mit einer fertigen Nachricht.</p>
+  </div>
+</section>
+{%- endif %}
