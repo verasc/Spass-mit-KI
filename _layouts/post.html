@@ -1,0 +1,91 @@
+---
+layout: default
+---
+{%- assign woerter = content | strip_html | number_of_words -%}
+{%- assign lesezeit = woerter | divided_by: 200 | plus: 1 -%}
+<section class="t-hero post-hero">
+  <div class="t-hero-inner">
+    <a class="blog-back" href="/blog/">← Alle Beiträge</a>
+    <div class="section-eyebrow">Blog</div>
+    <h1 class="t-hero-claim">{{ page.title }}</h1>
+    <p class="t-hero-meta">{{ site.author.name }} · <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{% include datum.html date=page.date %}</time> · {{ lesezeit }} Minuten Lesezeit</p>
+  </div>
+</section>
+
+<article class="post">
+  <div class="post-body">
+{{ content }}
+  </div>
+
+  <aside class="author-box" aria-label="Über die Autorin">
+    <img src="{{ site.author.bild }}" alt="Porträt von Vera Schiecke" width="110" height="110" loading="lazy">
+    <div>
+      <div class="section-eyebrow">Über die Autorin</div>
+      <div class="author-name">{{ site.author.name }}</div>
+      <p class="author-bio">{{ page.author_bio | default: site.author.bio }}</p>
+      <p class="author-dates">Veröffentlicht am {% include datum.html date=page.date %}. Zuletzt aktualisiert: {% include datum.html date=page.updated monat=true %}.</p>
+      <a class="btn btn-primary" href="/trainings.html">Zu den Trainings</a>
+    </div>
+  </aside>
+</article>
+<div class="post-end"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": {{ page.title | jsonify }},
+  "description": {{ page.description | jsonify }},
+  "inLanguage": "de-DE",
+  "mainEntityOfPage": {{ page.url | absolute_url | jsonify }},
+  "url": {{ page.url | absolute_url | jsonify }},
+  "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
+  "dateModified": {{ page.updated | default: page.date | date_to_xmlschema | jsonify }},
+  "image": [{% if page.og_image %}{{ page.url | append: page.og_image | absolute_url | jsonify }}{% endif %}{% if page.og_image and page.image %}, {% endif %}{% if page.image %}{{ page.url | append: page.image | absolute_url | jsonify }}{% endif %}],
+  "keywords": {{ page.tags | join: ", " | jsonify }},
+  "author": {
+    "@type": "Person",
+    "name": {{ site.author.name | jsonify }},
+    "url": {{ site.author.url | jsonify }},
+    "jobTitle": "KI-Trainerin und Diplom-Psychologin"
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": {{ site.author.name | jsonify }},
+    "url": {{ site.author.url | jsonify }}
+  }
+}
+</script>
+
+<script>
+/* Kopieren-Knopf für Prompt- und Code-Blöcke */
+document.querySelectorAll('.post-body pre').forEach(function (pre) {
+  var box = document.createElement('div');
+  box.className = 'code-box';
+  pre.parentNode.insertBefore(box, pre);
+  box.appendChild(pre);
+  var label = document.createElement('span');
+  label.className = 'code-label';
+  label.textContent = 'Prompt';
+  box.appendChild(label);
+  var btn = document.createElement('button');
+  btn.type = 'button';
+  btn.className = 'copy-btn';
+  btn.textContent = 'Kopieren';
+  btn.addEventListener('click', function () {
+    var text = pre.innerText.replace(/\n$/, '');
+    var fertig = function () {
+      btn.textContent = 'Kopiert ✓';
+      setTimeout(function () { btn.textContent = 'Kopieren'; }, 2000);
+    };
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(text).then(fertig);
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = text; document.body.appendChild(ta); ta.select();
+      document.execCommand('copy'); document.body.removeChild(ta); fertig();
+    }
+  });
+  box.appendChild(btn);
+});
+</script>

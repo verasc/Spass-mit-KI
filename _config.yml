@@ -1,0 +1,43 @@
+# Jekyll-Einstellungen für vera-schiecke.de
+# Die bestehenden HTML-Seiten (index.html, trainings.html usw.) bleiben unverändert,
+# Jekyll kopiert sie einfach mit. Nur der Blog wird aus Markdown erzeugt.
+title: Vera Schiecke
+description: KI-Trainerin und Diplom-Psychologin
+url: https://vera-schiecke.de
+lang: de
+
+author:
+  name: Vera Schiecke
+  url: https://vera-schiecke.de/
+  bild: /vera-foto-v2.webp
+  bio: >-
+    Vera Schiecke ist Diplom-Psychologin und KI-Trainerin aus Berlin.
+    Sie schult Teams in Microsoft 365 Copilot und Google Gemini.
+    Als zertifizierte Microsoft Office Specialist für PowerPoint kennt sie das
+    Programm bis in die tiefste Ecke des Folienmasters.
+
+# Blogbeiträge liegen unter /blog/<dateiname-ohne-datum>/
+permalink: /blog/:title/
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+  syntax_highlighter_opts:
+    disable: true
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+
+exclude:
+  - CLAUDE.md
+  - ANLEITUNG.md
+  - BLOG-ANLEITUNG.md
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
