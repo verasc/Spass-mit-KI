@@ -362,7 +362,7 @@
     padding: 64px 48px 32px;
   }
   .post-body {
-    max-width: 70ch;
+    max-width: 660px;
     margin: 0 auto;
     font-size: 18px;
     line-height: 1.75;
@@ -517,8 +517,7 @@
 
   /* Autorinnen-Box */
   .author-box {
-    font-size: 18px;
-    max-width: 70ch;
+    max-width: 660px;
     margin: 64px auto 0;
     background: var(--hell);
     border-radius: 20px;
@@ -533,8 +532,59 @@
   .author-name { font-family: 'Outfit', sans-serif; font-weight: 700; font-size: 20px; margin-bottom: 8px; }
   .author-bio { font-size: 16px; line-height: 1.65; color: var(--midnight); }
   .author-dates { font-size: 14px; color: var(--muted); margin-top: 12px; }
-  .author-box .btn { margin-top: 18px; font-size: 14px; padding: 11px 22px; }
+  .author-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px; }
+  .author-box .btn { font-size: 14px; padding: 11px 22px; }
   .post-end { padding-bottom: 96px; }
+
+  /* LinkedIn-Knopf */
+  .btn-linkedin {
+    background: var(--white);
+    color: var(--deep-blue);
+    border: 2px solid rgba(16,26,107,0.18);
+  }
+  .btn-linkedin:hover { border-color: #0A66C2; color: #0A66C2; }
+  .btn-linkedin svg { flex-shrink: 0; }
+
+  /* Varianten: A = schmale Spalte ohne Leiste, B = Leiste mit Profil, C = Leiste mit Inhalt + Profil */
+  .post-wrap { max-width: 660px; margin: 0 auto; }
+  .post--b .post-wrap, .post--c .post-wrap {
+    max-width: 1100px;
+    display: grid;
+    grid-template-columns: minmax(0, 660px) 280px;
+    justify-content: space-between;
+    gap: 64px;
+  }
+  .post--b .post-body, .post--c .post-body, .post--b .author-box, .post--c .author-box { margin-left: 0; margin-right: 0; }
+  .sidebar-sticky { position: sticky; top: 104px; display: flex; flex-direction: column; gap: 24px; }
+  .sidebar-card {
+    background: var(--hell);
+    border-radius: 20px;
+    padding: 28px 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 12px;
+  }
+  .sidebar-card img { width: 120px; height: 120px; border-radius: 50%; object-fit: cover; }
+  .post--c .sidebar-card img { width: 64px; height: 64px; }
+  .sidebar-name { font-family: 'Outfit', sans-serif; font-weight: 700; font-size: 19px; }
+  .sidebar-sub { font-size: 14px; line-height: 1.55; color: var(--muted); margin-bottom: 6px; }
+  .sidebar-card .btn { width: 100%; justify-content: center; font-size: 14px; padding: 12px 16px; }
+  .sidebar-title {
+    font-family: 'Outfit', sans-serif; font-weight: 700; font-size: 11px;
+    letter-spacing: 3px; text-transform: uppercase; color: var(--maj-light); margin-bottom: 12px;
+  }
+  .sidebar-toc ol { list-style: none; padding: 0; border-left: 2px solid rgba(16,26,107,0.12); }
+  .sidebar-toc li a {
+    display: block; padding: 7px 0 7px 16px; margin-left: -2px; border-left: 2px solid transparent;
+    font-size: 14px; line-height: 1.4; color: var(--muted); text-decoration: none;
+  }
+  .sidebar-toc li a:hover { color: var(--maj-light); border-left-color: var(--maj-light); }
+  @media (max-width: 1000px) {
+    .post--b .post-wrap, .post--c .post-wrap { display: block; max-width: 660px; }
+    .post-sidebar { display: none; }
+  }
 
   @media (max-width: 900px) {
     .blog-list { padding: 48px 24px 72px; }
