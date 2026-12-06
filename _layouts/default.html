@@ -38,7 +38,7 @@
 <meta name="twitter:description" content="{{ page.description | default: site.description | escape }}">
 <meta name="twitter:image" content="{{ og_bild }}">
 {%- if page.image_alt %}
-<meta name="twitter:image:alt" content="{{ page.image_alt | escape }}">
+<meta name="twitter:image:alt" content="{{ page.vorschau_alt | default: page.image_alt | escape }}">
 {%- endif %}
 </head>
 <body>
