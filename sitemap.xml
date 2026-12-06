@@ -1,0 +1,15 @@
+---
+layout: null
+sitemap: false
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>{{ "/" | absolute_url }}</loc></url>
+  <url><loc>{{ "/trainings.html" | absolute_url }}</loc></url>
+  <url><loc>{{ "/blog/" | absolute_url }}</loc>{% if site.posts.size > 0 %}<lastmod>{{ site.posts.first.updated | default: site.posts.first.date | date: "%Y-%m-%d" }}</lastmod>{% endif %}</url>
+  {%- for post in site.posts %}
+  <url><loc>{{ post.url | absolute_url }}</loc><lastmod>{{ post.updated | default: post.date | date: "%Y-%m-%d" }}</lastmod></url>
+  {%- endfor %}
+  <url><loc>{{ "/impressum.html" | absolute_url }}</loc></url>
+  <url><loc>{{ "/datenschutz.html" | absolute_url }}</loc></url>
+</urlset>
