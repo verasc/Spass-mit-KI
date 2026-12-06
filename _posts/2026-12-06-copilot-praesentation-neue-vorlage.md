@@ -25,12 +25,10 @@ In diesem Artikel schauen wir uns an, was du dafür brauchst, welchen Prompt ich
 
 ## Was brauchst du dafür?
 
-Du brauchst drei Dinge: die passende Lizenz, ein Markenkit und eine gut gebaute neue Vorlage.
+Du brauchst drei Dinge: Copilot in PowerPoint, ein Markenkit und eine gut gebaute neue Vorlage.
 
 - **Ein Markenkit mit der neuen Vorlage.** Ein Markenkit bündelt das Corporate Design für Copilot: die PowerPoint-Vorlage, dazu Farben, Schriften und Logos. Es gibt [offizielle Markenkits](https://adoption.microsoft.com/de-de/copilot/brand-kits/), die die Markenverantwortlichen für die ganze Firma pflegen, und persönliche.
 - **Eine sauber gebaute Vorlage.** Copilot arbeitet mit den Layouts aus dem Folienmaster. Je klarer die Layouts und Platzhalter, desto besser trifft Copilot die richtige Folie. Microsoft bietet dafür im Markenkit eine [Vorlagenprüfung](https://support.microsoft.com/en-gb/powerpoint/copilot/manage-brand-kit-template-settings-in-powerpoint) mit Verbesserungsvorschlägen an.
-
-Du siehst die Markenkit-Auswahl in PowerPoint noch nicht? Dann fehlt entweder die Lizenz, oder die Funktion ist in deiner Organisation noch nicht ausgerollt. Frag im Zweifel deine IT.
 
 ## So gehst du vor: fünf Schritte
 
