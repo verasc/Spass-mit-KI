@@ -12,7 +12,11 @@ layout: default
   </div>
 </section>
 
-<article class="post">
+{%- assign variante = site.blog_layout | default: "c" -%}
+{%- capture teilen_url %}https://www.linkedin.com/sharing/share-offsite/?url={{ page.url | absolute_url | url_encode }}{% endcapture -%}
+<article class="post post--{{ variante }}">
+ <div class="post-wrap">
+  <div class="post-main">
   <div class="post-body">
 {{ content }}
   </div>
@@ -24,9 +28,33 @@ layout: default
       <div class="author-name">{{ site.author.name }}</div>
       <p class="author-bio">{{ page.author_bio | default: site.author.bio }}</p>
       <p class="author-dates">Veröffentlicht am {% include datum.html date=page.date %}. Zuletzt aktualisiert: {% include datum.html date=page.updated monat=true %}.</p>
-      <a class="btn btn-primary" href="/trainings.html">Zu den Trainings</a>
+      <div class="author-actions">
+        <a class="btn btn-primary" href="/#kontakt">Erstgespräch anfragen</a>
+        <a class="btn btn-linkedin" href="{{ teilen_url }}" target="_blank" rel="noopener">{% include icon-linkedin.html %}Auf LinkedIn teilen</a>
+      </div>
     </div>
   </aside>
+  </div>
+  {%- if variante != "a" %}
+  <aside class="post-sidebar" aria-label="Seitenleiste">
+    <div class="sidebar-sticky">
+      {%- if variante == "c" %}
+      <div class="sidebar-toc" role="navigation" aria-label="Inhalt">
+        <div class="sidebar-title">Inhalt</div>
+        <ol id="toc"></ol>
+      </div>
+      {%- endif %}
+      <div class="sidebar-card">
+        <img src="{{ site.author.bild }}" alt="Porträt von Vera Schiecke" width="{% if variante == 'c' %}64{% else %}120{% endif %}" height="{% if variante == 'c' %}64{% else %}120{% endif %}">
+        <div class="sidebar-name">{{ site.author.name }}</div>
+        <p class="sidebar-sub">KI-Trainerin und Diplom-Psychologin. Ich schule Teams in Copilot und Gemini.</p>
+        <a class="btn btn-primary" href="/#kontakt">Erstgespräch anfragen</a>
+        <a class="btn btn-linkedin" href="{{ teilen_url }}" target="_blank" rel="noopener">{% include icon-linkedin.html %}Auf LinkedIn teilen</a>
+      </div>
+    </div>
+  </aside>
+  {%- endif %}
+ </div>
 </article>
 <div class="post-end"></div>
 
@@ -58,6 +86,17 @@ layout: default
 </script>
 
 <script>
+/* Inhaltsverzeichnis für die Seitenleiste */
+(function () {
+  var toc = document.getElementById('toc');
+  if (!toc) return;
+  document.querySelectorAll('.post-body h2[id]').forEach(function (h) {
+    var li = document.createElement('li');
+    var a = document.createElement('a');
+    a.href = '#' + h.id; a.textContent = h.textContent;
+    li.appendChild(a); toc.appendChild(li);
+  });
+})();
 /* Kopieren-Knopf für Prompt- und Code-Blöcke */
 document.querySelectorAll('.post-body pre').forEach(function (pre) {
   var box = document.createElement('div');

@@ -16,6 +16,9 @@ author:
     Als zertifizierte Microsoft Office Specialist für PowerPoint kennt sie das
     Programm bis in die tiefste Ecke des Folienmasters.
 
+# Layout der Artikelseite: a = schmale Spalte, b = Seitenleiste mit Profil, c = Seitenleiste mit Inhalt + Profil
+blog_layout: c
+
 # Blogbeiträge liegen unter /blog/<dateiname-ohne-datum>/
 permalink: /blog/:title/
 

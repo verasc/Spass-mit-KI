@@ -43,12 +43,10 @@ Der ganze Ablauf dauert bei zehn Folien rund zehn Minuten, davon sechs Minuten W
 4. **Warten.** Bei mir hat es knapp sechs Minuten gedauert. Copilot zeigt dabei an, woran es gerade arbeitet, zum Beispiel an einem einheitlichen Stil für Achsen, Farben und Beschriftungen der Diagramme.
 5. **Ergebnis kontrollieren.** Geh jede Folie durch und vergleiche sie mit dem Original. Die Checkliste weiter unten hilft dir dabei.
 
-<div class="bild-paar bild-einzeln">
-<figure>
-<img src="bilder/markenkit-auswahl.webp" alt="Copilot-Bereich in PowerPoint mit geöffneter Markenkit-Auswahl: zwei Markenkits („Demo“ und „Vera“) und die Option, ein neues anzulegen; darunter der eingegebene Prompt" width="368" height="640" loading="lazy">
+<figure class="bild-breit">
+<img src="bilder/markenkit-auswahl-de.webp" alt="Copilot in PowerPoint, zwei Ausschnitte: links das Plus im Eingabefeld (1) mit geöffnetem Menü und dem Eintrag „Marke auswählen“ (2), rechts die Markenauswahl mit den Kits „Demo“ und „Vera“ (3) und der Option „Marken-Kit erstellen“" width="1508" height="690" loading="lazy">
 <figcaption>Schritt 2: Markenkit auswählen</figcaption>
 </figure>
-</div>
 
 ## Der Prompt zum Kopieren
 
