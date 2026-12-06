@@ -336,7 +336,7 @@
   }
   .blog-card:hover { transform: translateY(-3px); box-shadow: 0 12px 32px rgba(16,26,107,0.12); }
   .blog-card a { text-decoration: none; color: inherit; display: flex; flex-direction: column; height: 100%; }
-  .blog-card img { width: 100%; height: auto; aspect-ratio: 1600 / 529; object-fit: cover; display: block; background: var(--deep-blue); }
+  .blog-card img { width: 100%; height: auto; aspect-ratio: 1200 / 630; object-fit: cover; display: block; background: var(--deep-blue); }
   .blog-card-body { padding: 26px 28px 30px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
   .blog-card-date { font-size: 13px; color: var(--muted); }
   .blog-card-title {
