@@ -8,6 +8,8 @@ lang: de
 image: bilder/titelbild-vorher-nachher.webp
 image_alt: "Titelfolie „Digital Lab Notebook Rollout“ zweimal nebeneinander: links unter „Vorher“ in der alten, hellen Vorlage mit Petrol-Band, rechts unter „Nachher“ in der neuen, dunklen Vorlage mit lila Kugeln"
 og_image: bilder/og-bild.jpg
+vorschau: bilder/vorschau.webp
+vorschau_alt: "Schematische Grafik: eine alte, helle Folie und darüber dieselbe Folie im neuen, dunklen Design, daneben der Titel „Alte Folien ins neue Design“"
 tags: [Copilot, PowerPoint, Markenkit, Vorlagen]
 workshop: copilot-powerpoint
 ---
