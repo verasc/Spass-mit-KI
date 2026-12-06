@@ -18,7 +18,9 @@ description: "Praxisnahe Artikel von Vera Schiecke zu Microsoft 365 Copilot, Gem
     {%- for post in site.posts %}
     <article class="blog-card">
       <a href="{{ post.url }}">
-        {%- if post.image %}
+        {%- if post.vorschau %}
+        <img src="{{ post.url }}{{ post.vorschau }}" alt="{{ post.vorschau_alt | escape }}" width="1200" height="630"{% unless forloop.first %} loading="lazy"{% endunless %}>
+        {%- elsif post.image %}
         <img src="{{ post.url }}{{ post.image }}" alt="{{ post.image_alt | escape }}" width="1600" height="529"{% unless forloop.first %} loading="lazy"{% endunless %}>
         {%- endif %}
         <div class="blog-card-body">
