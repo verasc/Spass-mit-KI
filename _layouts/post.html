@@ -21,6 +21,7 @@ layout: default
 {{ content }}
   </div>
 
+  {%- if variante == "a" %}
   <aside class="author-box" aria-label="Über die Autorin">
     <img src="{{ site.author.bild }}" alt="Porträt von Vera Schiecke" width="110" height="110" loading="lazy">
     <div>
@@ -34,6 +35,7 @@ layout: default
       </div>
     </div>
   </aside>
+  {%- endif %}
   </div>
   {%- if variante != "a" %}
   <aside class="post-sidebar" aria-label="Seitenleiste">
@@ -45,9 +47,13 @@ layout: default
       </div>
       {%- endif %}
       <div class="sidebar-card">
-        <img src="{{ site.author.bild }}" alt="Porträt von Vera Schiecke" width="{% if variante == 'c' %}64{% else %}120{% endif %}" height="{% if variante == 'c' %}64{% else %}120{% endif %}">
-        <div class="sidebar-name">{{ site.author.name }}</div>
-        <p class="sidebar-sub">KI-Trainerin und Diplom-Psychologin. Ich schule Teams in Copilot und Gemini.</p>
+        <div class="sidebar-person">
+          <img src="{{ site.author.bild }}" alt="Porträt von Vera Schiecke" width="56" height="56">
+          <div>
+            <div class="sidebar-name">{{ site.author.name }}</div>
+            <p class="sidebar-sub">KI-Trainerin und Diplom-Psychologin</p>
+          </div>
+        </div>
         <a class="btn btn-primary" href="/#kontakt">Erstgespräch anfragen</a>
         <a class="btn btn-linkedin" href="{{ teilen_url }}" target="_blank" rel="noopener">{% include icon-linkedin.html %}Auf LinkedIn teilen</a>
       </div>
