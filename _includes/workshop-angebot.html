@@ -9,7 +9,7 @@
     <div class="ws-mini">Themen</div>
     <ul class="ws-liste">
       {%- for t in w.themen %}
-      <li>{{ t }}</li>
+      <li><strong>{{ t.titel }}:</strong> {{ t.text }}</li>
       {%- endfor %}
     </ul>
   </div>

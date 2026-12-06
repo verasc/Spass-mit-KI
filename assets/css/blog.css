@@ -629,6 +629,7 @@
     position: relative; padding: 8px 0 8px 26px; font-size: 14.5px; line-height: 1.5;
     border-bottom: 1px solid rgba(255,255,255,0.08);
   }
+  .ws-liste li strong { color: var(--white); font-weight: 700; }
   .ws-liste li::before { content: '✓'; position: absolute; left: 0; color: var(--maj-glow); font-weight: 700; }
   .ws-side { display: flex; flex-direction: column; }
   .ws-fakten { display: grid; grid-template-columns: 84px 1fr; column-gap: 14px; }

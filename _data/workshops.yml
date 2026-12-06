@@ -9,17 +9,22 @@ copilot-powerpoint:
     verlässlich mitarbeitet: von der ersten Präsentation über das Umbauen alter
     Folien bis zur Kontrolle der Ergebnisse.
   themen:
-    - Präsentationen mit Copilot erstellen und überarbeiten
-    - Alte Folien mit dem Markenkit in die neue Vorlage bringen
-    - Prompts, die in PowerPoint verlässlich funktionieren
-    - Folienmaster so aufbauen, dass Copilot ihn versteht
-    - Ergebnisse prüfen und gezielt nachbessern
+    - titel: Copilot in PowerPoint im Überblick
+      text: wo man ihn findet, was er kann, wie man optimal damit arbeitet
+    - titel: Botschaft und Storyline
+      text: mit Copilot Ziel und Kernaussage klären, Informationen aus verschiedenen Quellen bündeln und daraus eine klare Gliederung ableiten
+    - titel: Präsentationen aus vorhandenen Dateien
+      text: Folien aus Word-Dokumenten erstellen, Excel-Daten visualisieren, Aufbau und Folientitel verbessern
+    - titel: Im Firmendesign arbeiten
+      text: Vorlage und Brand Kit nutzen, bestehende alte Folien in ein neues Design bringen
+    - titel: Überarbeiten und Routine abgeben
+      text: textlastige Folien visualisieren, Bilder und Skizzen in bearbeitbare Folien umwandeln, Zahlen aktualisieren, eingebaute Skills und interaktive Folien und Dashboards erstellen
   fakten:
     - [Dauer, "2 Stunden"]
-    - [Format, "Inhouse, vor Ort oder online"]
+    - [Format, "Inhouse, online"]
     - [Für wen, "Teams, die Copilot in PowerPoint nutzen"]
   preis: Angebot auf Anfrage
-  preis_hinweis: passend zu Teamgröße und Format
+  preis_hinweis: passend zu Teamgröße und Umfang
   button: Workshop anfragen
   mail_betreff: "Anfrage Inhouse-Workshop Copilot in PowerPoint"
-  mail_text: "Hallo Vera,\n\nich interessiere mich für einen Inhouse-Workshop \"Copilot in PowerPoint\" (2 Stunden).\n\nUnternehmen:\nAnzahl Teilnehmende:\nVor Ort oder online:\nWunschzeitraum:\n\nViele Grüße\n"
+  mail_text: "Hallo Vera,\n\nich interessiere mich für einen Inhouse-Workshop \"Copilot in PowerPoint\" (2 Stunden).\n\nUnternehmen:\nAnzahl Teilnehmende:\nWunschzeitraum:\n\nViele Grüße\n"
