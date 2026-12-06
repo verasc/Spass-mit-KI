@@ -27,7 +27,6 @@ In diesem Artikel schauen wir uns an, was du dafür brauchst, welchen Prompt ich
 
 Du brauchst drei Dinge: die passende Lizenz, ein Markenkit und eine gut gebaute neue Vorlage.
 
-- **Microsoft Copilot Premium.**
 - **Ein Markenkit mit der neuen Vorlage.** Ein Markenkit bündelt das Corporate Design für Copilot: die PowerPoint-Vorlage, dazu Farben, Schriften und Logos. Es gibt [offizielle Markenkits](https://adoption.microsoft.com/de-de/copilot/brand-kits/), die die Markenverantwortlichen für die ganze Firma pflegen, und persönliche.
 - **Eine sauber gebaute Vorlage.** Copilot arbeitet mit den Layouts aus dem Folienmaster. Je klarer die Layouts und Platzhalter, desto besser trifft Copilot die richtige Folie. Microsoft bietet dafür im Markenkit eine [Vorlagenprüfung](https://support.microsoft.com/en-gb/powerpoint/copilot/manage-brand-kit-template-settings-in-powerpoint) mit Verbesserungsvorschlägen an.
 
