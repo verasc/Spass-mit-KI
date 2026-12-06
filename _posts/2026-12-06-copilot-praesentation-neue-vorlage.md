@@ -9,6 +9,7 @@ image: bilder/titelbild-vorher-nachher.webp
 image_alt: "Titelfolie „Digital Lab Notebook Rollout“ zweimal nebeneinander: links unter „Vorher“ in der alten, hellen Vorlage mit Petrol-Band, rechts unter „Nachher“ in der neuen, dunklen Vorlage mit lila Kugeln"
 og_image: bilder/og-bild.jpg
 tags: [Copilot, PowerPoint, Markenkit, Vorlagen]
+workshop: copilot-powerpoint
 ---
 
 Neues Corporate Design, und auf dem Laufwerk liegen noch Dutzende Präsentationen im alten Look. Wer die schon einmal von Hand umgebaut hat, kennt das: Folie anklicken, neues Layout zuweisen und zusehen, wie der Text aus dem Platzhalter rutscht. Es folgt viel manuelle Formatierungsarbeit. Das kostet Stunden und ist eine der nervigsten Aufgaben im PowerPoint-Alltag.
