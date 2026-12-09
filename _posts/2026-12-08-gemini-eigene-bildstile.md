@@ -84,10 +84,10 @@ So kannst du später noch ein Logo oder die Schriftart(en) der Marke hinzufügen
 
 Es gibt zwei Wege:
 
-- **A) Über die Mediathek:** Mediathek → Stil anklicken → Use style
-- **B) Direkt im Chat:** Im Chat einmal auf das Plus klicken, „Bild erstellen“ aktivieren und dann per @-Zeichen euren Stil auswählen.
+- **Über die Mediathek:** Mediathek → Stil anklicken → Use style
+- **Direkt im Chat:** Im Chat per @-Zeichen euren Stil auswählen.
 
-Weg B finde ich im Alltag praktischer. Du bleibst im Chat und musst nicht erst in die Mediathek wechseln. Danach beschreibst du nur noch, was auf dem Bild zu sehen sein soll. Um den Look kümmert sich der Stil.
+Den Weg direkt im Chat finde ich im Alltag praktischer. Du bleibst im Chat und musst nicht erst in die Mediathek wechseln. Danach beschreibst du nur noch, was auf dem Bild zu sehen sein soll. Um den Look kümmert sich der Stil.
 
 ## Weitere Highlights bei der Bildbearbeitung direkt in Gemini
 
