@@ -11,6 +11,7 @@ og_image: bilder/og-bild.jpg
 vorschau: bilder/vorschau.webp
 vorschau_alt: "Schematische Grafik: eine Stil-Karte mit vier Referenzbildern und einer Farbpalette in Blau, Creme und Rostrot, daneben der Titel „Eigene Bildstile in Gemini“"
 tags: [Gemini, Nano Banana, Bildstile, Visual AI]
+workshop: ki-bildgenerierung
 ---
 
 Nano Banana 3 ist draußen. Google hat sein neues Bildmodell am 8. Dezember 2026 vorgestellt, und es steckt direkt in der Gemini-App.
