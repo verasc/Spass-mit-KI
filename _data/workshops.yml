@@ -28,3 +28,32 @@ copilot-powerpoint:
   button: Workshop anfragen
   mail_betreff: "Anfrage Inhouse-Workshop Copilot in PowerPoint"
   mail_text: "Hallo Vera,\n\nich interessiere mich für einen Inhouse-Workshop \"Copilot in PowerPoint\" (2 Stunden).\n\nUnternehmen:\nAnzahl Teilnehmende:\nWunschzeitraum:\n\nViele Grüße\n"
+
+ki-bildgenerierung:
+  label: Inhouse-Workshop
+  titel: KI-Bildgenerierung
+  unterzeile: "Von der Idee zum Bild, das ihr wirklich verwenden könnt."
+  text: >-
+    Bild-KI ist schnell ausprobiert und schwer gut zu benutzen. In diesem Workshop
+    geht es darum, ohne stundenlanges Rumprobieren zu Bildern zu kommen, die den
+    Qualitätsanspruch erfüllen, für Präsentationen, Social Media oder erste Entwürfe.
+  themen:
+    - titel: Das richtige Tool
+      text: welches Tool für welche Aufgabe, vom Moodboard über Icons bis zum Keyvisual
+    - titel: Vom Bild im Kopf zum Prompt
+      text: eine Bildidee in einen Prompt übersetzen
+    - titel: Wie ein gutes Foto entsteht
+      text: Licht, Perspektive, Bildausschnitt und Co.
+    - titel: Eigene Bildstile
+      text: einen Stil festlegen und über eine ganze Bildstrecke halten, zum Beispiel mit eigenen Stilen in Gemini
+    - titel: Nachbearbeiten
+      text: einzelne Elemente gezielt ändern und hochskalieren bis zur Druckauflösung
+  fakten:
+    - [Dauer, "halber Tag"]
+    - [Format, "Inhouse, vor Ort oder online"]
+    - [Für wen, "Marketing, Kommunikation und alle, die regelmäßig Bildmaterial brauchen"]
+  preis: Angebot auf Anfrage
+  preis_hinweis: passend zu Teamgröße und Umfang
+  button: Workshop anfragen
+  mail_betreff: "Anfrage Inhouse-Workshop KI-Bildgenerierung"
+  mail_text: "Hallo Vera,\n\nich interessiere mich für einen Inhouse-Workshop \"KI-Bildgenerierung\".\n\nUnternehmen:\nAnzahl Teilnehmende:\nWunschzeitraum:\n\nViele Grüße\n"
