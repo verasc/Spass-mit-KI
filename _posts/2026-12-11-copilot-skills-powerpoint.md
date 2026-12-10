@@ -62,7 +62,7 @@ Kleiner Stolperstein: Vier Skills findest du nicht direkt in der Liste. Sie stec
 
 Gut möglich, dass du mehr Skills siehst als ich. Microsoft erweitert die Liste ständig. Außerdem kann eure Organisation eigene Skills für alle im Unternehmen ausrollen. Auch die erscheinen dann in deiner Liste.
 
-## Skills von Microsoft und eigene Skills
+## Drei Arten von Skills
 
 Es gibt drei Arten von Skills.
 
