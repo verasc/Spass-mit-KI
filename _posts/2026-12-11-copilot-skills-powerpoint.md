@@ -32,8 +32,6 @@ In diesem Artikel schauen wir uns an, was Skills überhaupt sind, welche Microso
 | Bei komplexen Themen | Interaktive Folie erstellen | Dashboard, Zeitleiste und mehr als HTML |
 | Bevor ihr eine Vorlage nutzt | Vorlagenbewertung | Prüfung der Vorlage gegen eine Checkliste |
 
-Arbeitest du mit der englischen Oberfläche? Dann heißen die Skills Clarify my thinking, Review this presentation, Prepare for questions, Explain this presentation, Reimagine this slide, Create interactive slide und Template assessment.
-
 ## Was ist ein Skill?
 
 Ein Skill ist eine gespeicherte Anleitung für eine Aufgabe, die immer wieder vorkommt. Statt jedes Mal einen langen Prompt zu schreiben, wählst du den Skill aus. Copilot weiß dann, welche Schritte er gehen soll und wie das Ergebnis aussehen soll.
@@ -62,13 +60,19 @@ Copilot kann einen Skill auch von sich aus nutzen, wenn er zu deiner Anfrage pas
 
 Kleiner Stolperstein: Vier Skills findest du nicht direkt in der Liste. Sie stecken im Bereich **Analysieren**. Das sind Diese Präsentation überprüfen, Klarer denken, Diese Präsentation erläutern und Vorlagenbewertung.
 
+Gut möglich, dass du mehr Skills siehst als ich. Microsoft erweitert die Liste ständig. Außerdem kann eure Organisation eigene Skills für alle im Unternehmen ausrollen. Auch die erscheinen dann in deiner Liste.
+
 ## Skills von Microsoft und eigene Skills
 
-Es gibt zwei Arten von Skills.
+Es gibt drei Arten von Skills.
 
-**Skills von Microsoft** sind schon eingebaut. Du musst nichts einrichten, du kannst sie nur ein- und ausschalten. Microsoft verteilt sie nach und nach. Deshalb sieht nicht jede:r schon dieselbe Liste wie ich.
+**Skills von Microsoft** sind schon eingebaut. Du musst nichts einrichten, du kannst sie nur ein- und ausschalten. Microsoft verteilt sie nach und nach.
 
-**Eigene Skills** legst du selbst an. Das lohnt sich für alles, was du immer wieder gleich machst. Zum Beispiel: Folientitel als Aussage formulieren, eine Management-Summary-Folie bauen oder Texte nach euren Schreibregeln prüfen. Dazu gleich mehr.
+**Eigene Skills** legst du selbst an. Das lohnt sich für alles, was du immer wieder gleich machst. Zum Beispiel: Folientitel als Aussage formulieren, eine Management-Summary-Folie bauen oder Texte nach euren Schreibregeln prüfen. Ein eigener Skill gilt nur für dich.
+
+**Organisationsweite Skills** stellt euer Unternehmen bereit, zum Beispiel die IT oder die Markenverantwortlichen. Sie stehen dann allen oder bestimmten Teams zur Verfügung.
+
+Wie du eigene Skills anlegst und wie Skills ins ganze Unternehmen kommen, zeige ich weiter unten.
 
 Zuerst schauen wir uns an, was die Skills von Microsoft können.
 
@@ -100,13 +104,13 @@ Dieser Skill ist für Präsentationen gedacht, die du nicht selbst gebaut hast. 
 
 ### Diese Folie neu gestalten
 
-Du hast eine Folie, die nicht wirkt? Dieser Skill macht daraus drei neue Ideen. Laut [HubSite 365](https://www.hubsite365.com/en-ww/crm-pages/new-copilot-powerpoint-skill-reimagine-this-slide.htm) kommen die Vorschläge als neue Folien dazu, das Original bleibt erhalten.
+Du hast eine Folie, die nicht wirkt? Dieser Skill macht daraus drei neue Ideen.
 
 ### Interaktive Folie erstellen
 
 Dieser Skill baut Dashboards, interaktive Zeitleisten, Animationen und alles, was sich per HTML darstellen lässt. Copilot setzt dafür ein HTML-Objekt auf die Folie. Das ist stark, wenn du ein komplexes Thema zum Anklicken aufbereiten willst.
 
-**Gut zu wissen:** Wer die Präsentation als PDF oder ausgedruckt bekommt, sieht laut [WindowsForum](https://windowsforum.com/news/powerpoint-interactive-slides-copilot-setup-teams-limits-licensing-and-rollout.449132/) nur ein Standbild.
+**Gut zu wissen:** Wo PowerPoint die Folie nicht abspielen kann, zum Beispiel im PDF, erscheint nur ein Standbild.
 
 ### Vorlagenbewertung
 
@@ -118,7 +122,11 @@ Dieser Skill macht aus einer Textfolie ein Bild. Davon rate ich ab. Das Ergebnis
 
 ## So legst du eigene Skills an
 
-Für eigene Skills brauchst du die Lizenz Microsoft Copilot Premium. Du legst sie im selben Fenster an, in dem du die Skills ein- und ausschaltest: drei Punkte → **Verwalten von Plug-Ins** → **Hinzufügen**. Dort hast du drei Möglichkeiten:
+Für eigene Skills brauchst du die Lizenz Microsoft Copilot Premium. Du legst sie im selben Fenster an, in dem du die Skills ein- und ausschaltest: drei Punkte → **Verwalten von Plug-Ins**.
+
+Beim allerersten Mal legst du dort zuerst deinen Skills-Ordner an. Das ist ein Ordner in deinem OneDrive, in dem Copilot deine eigenen Skills speichert. Dafür klickst du einfach auf den Knopf, den Copilot dir im Bereich „Benutzerdefinierte Qualifikation…“ anzeigt. Die Übersetzung ist etwas holprig, gemeint sind deine eigenen Skills.
+
+Danach klickst du auf **Hinzufügen** und hast drei Möglichkeiten:
 
 - **Skill aufzeichnen:** Du machst die Aufgabe einmal in PowerPoint vor, und Copilot schreibt daraus einen Skill.
 - **Hochladen:** Du lädst eine fertige Skill-Datei hoch.
@@ -148,9 +156,9 @@ Behalte Zahlen und Fachbegriffe bei.
 Zeige mir vorher eine Liste mit altem und neuem Titel und ändere erst nach meinem OK.
 ```
 
-Copilot speichert eigene Skills in einem Ordner namens „skills“ in deinem OneDrive ([Anleitung von Microsoft](https://support.microsoft.com/en-us/powerpoint/copilot/copilot-in-powerpoint-skills)). Jeder Skill liegt dort in einem eigenen Unterordner, und der muss genauso heißen wie der Name in der Datei. Sonst übergeht Copilot den Skill. In der Liste findest du deine Skills unter dem etwas holprig übersetzten Eintrag „Benutzerdefinierte Qualifikation…“.
+Jeder Skill liegt im Skills-Ordner in einem eigenen Unterordner, und der muss genauso heißen wie der Name in der Datei. Sonst übergeht Copilot den Skill ([Anleitung von Microsoft](https://support.microsoft.com/en-us/powerpoint/copilot/copilot-in-powerpoint-skills)). Legst du den Skill über Hinzufügen an, kümmert sich Copilot darum.
 
-Ein eigener Skill gilt erst einmal nur für dich. **Und wenn das ganze Team ihn nutzen soll?** Dafür gibt es zwei Wege:
+**Und wenn das ganze Team einen Skill nutzen soll?** Dann wird daraus ein organisationsweiter Skill. Dafür gibt es zwei Wege:
 
 - **Über die IT:** Admins verteilen Skills über das [Microsoft 365 Admin Center](https://support.microsoft.com/en-us/powerpoint/copilot/deploy-organization-skills-for-copilot-in-powerpoint) an alle oder an bestimmte Gruppen.
 - **Über das Markenkit:** Wer ein Markenkit verwaltet, kann dort [Skills hinzufügen](https://support.microsoft.com/powerpoint/copilot/brand-skill-support-copilot-powerpoint). Alle, die das Markenkit in Copilot auswählen, können dann auch diese Skills nutzen. Das finde ich besonders praktisch: Vorlage, Farben und eure Regeln für gute Folien kommen aus einer Hand.
