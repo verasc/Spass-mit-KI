@@ -16,7 +16,7 @@ workshop: copilot-powerpoint
 
 Copilot in PowerPoint hat inzwischen eine ganze Liste mit Skills: Diese Präsentation überprüfen, Klarer denken, Auf Fragen vorbereiten und einige mehr. Copilot-Skills sind gespeicherte Anleitungen für Aufgaben, die immer wieder vorkommen. Du wählst den Skill aus, und Copilot arbeitet die Aufgabe nach festen Schritten ab. Aber welcher Skill hilft dir wann?
 
-Die kurze Antwort: Für die eigene Präsentation brauchst du vor allem drei Skills. **Klarer denken** ganz am Anfang, **Diese Präsentation überprüfen** beim Überarbeiten und **Auf Fragen vorbereiten** vor dem Termin. Mein Favorit ist Auf Fragen vorbereiten. Denn den Blick von außen auf das eigene Deck bekommt man allein am schwersten hin.
+Die kurze Antwort: Für die inhaltliche Überarbeitung deiner Präsentation brauchst du vor allem drei Skills. **Klarer denken** ganz am Anfang, **Diese Präsentation überprüfen** beim Überarbeiten und **Auf Fragen vorbereiten** vor dem Termin. Mein Favorit ist Auf Fragen vorbereiten. Denn den Blick von außen auf das eigene Deck bekommt man allein am schwersten hin.
 
 In diesem Artikel schauen wir uns an, was Skills überhaupt sind, welche Microsoft mitliefert, was jeder davon kann und wie du eigene Skills anlegst.
 
