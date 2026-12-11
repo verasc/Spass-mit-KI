@@ -3,7 +3,7 @@
 copilot-powerpoint:
   label: Inhouse-Workshop
   titel: Copilot in PowerPoint
-  unterzeile: "In zwei Stunden vom ersten Prompt zur fertigen Präsentation im eigenen Design."
+  unterzeile: "In einem halben Tag vom ersten Prompt zur fertigen Präsentation im eigenen Design."
   text: >-
     Ich zeige deinem Team live an euren eigenen Folien, wie Copilot in PowerPoint
     verlässlich mitarbeitet: von der ersten Präsentation über das Umbauen alter
@@ -20,14 +20,14 @@ copilot-powerpoint:
     - titel: Überarbeiten und Routine abgeben
       text: textlastige Folien visualisieren, Bilder und Skizzen in bearbeitbare Folien umwandeln, Zahlen aktualisieren, eingebaute Skills und interaktive Folien und Dashboards erstellen
   fakten:
-    - [Dauer, "2 Stunden"]
+    - [Dauer, "halber Tag"]
     - [Format, "Inhouse, online"]
     - [Für wen, "Teams, die Copilot in PowerPoint nutzen"]
   preis: Angebot auf Anfrage
   preis_hinweis: passend zu Teamgröße und Umfang
   button: Workshop anfragen
   mail_betreff: "Anfrage Inhouse-Workshop Copilot in PowerPoint"
-  mail_text: "Hallo Vera,\n\nich interessiere mich für einen Inhouse-Workshop \"Copilot in PowerPoint\" (2 Stunden).\n\nUnternehmen:\nAnzahl Teilnehmende:\nWunschzeitraum:\n\nViele Grüße\n"
+  mail_text: "Hallo Vera,\n\nich interessiere mich für einen Inhouse-Workshop \"Copilot in PowerPoint\" (halber Tag).\n\nUnternehmen:\nAnzahl Teilnehmende:\nWunschzeitraum:\n\nViele Grüße\n"
 
 ki-bildgenerierung:
   label: Inhouse-Workshop
