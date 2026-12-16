@@ -112,7 +112,7 @@ document.querySelectorAll('.post-body pre').forEach(function (pre) {
   box.appendChild(pre);
   var label = document.createElement('span');
   label.className = 'code-label';
-  label.textContent = 'Prompt';
+  label.textContent = pre.closest('.language-markdown') || pre.querySelector('.language-markdown') ? 'SKILL.md' : 'Prompt';
   box.appendChild(label);
   var btn = document.createElement('button');
   btn.type = 'button';
