@@ -165,8 +165,6 @@ Jeder Skill liegt im Skills-Ordner in einem eigenen Unterordner, und der muss ge
 - **Über die IT:** Admins verteilen Skills über das [Microsoft 365 Admin Center](https://support.microsoft.com/en-us/powerpoint/copilot/deploy-organization-skills-for-copilot-in-powerpoint) an alle oder an bestimmte Gruppen.
 - **Über das Markenkit:** Wer ein Markenkit verwaltet, kann dort [Skills hinzufügen](https://support.microsoft.com/powerpoint/copilot/brand-skill-support-copilot-powerpoint). Alle, die das Markenkit in Copilot auswählen, können dann auch diese Skills nutzen. Das finde ich besonders praktisch: Vorlage, Farben und eure Regeln für gute Folien kommen aus einer Hand.
 
-Skills gibt es übrigens nicht nur in PowerPoint. In Excel liefert Microsoft zum Beispiel einen Skill zum Bereinigen von Daten mit. Hier bleibe ich bei PowerPoint.
-
 ## In welcher Reihenfolge nutze ich die Skills?
 
 Für die eigene Präsentation nutze ich drei Skills nacheinander:
