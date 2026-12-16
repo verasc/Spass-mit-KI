@@ -1,8 +1,8 @@
 ---
 title: "Copilot-Skills in PowerPoint: Welcher hilft wann?"
 description: "Was Skills in Copilot sind, welche Microsoft in PowerPoint mitliefert, was jeder davon kann und wie du eigene Skills anlegst."
-date: 2026-12-11
-updated: 2026-12-11
+date: 2026-12-16
+updated: 2026-12-16
 author: Vera Schiecke
 lang: de
 image: bilder/skills-liste.webp
