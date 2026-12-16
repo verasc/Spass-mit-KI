@@ -106,6 +106,8 @@ Dieser Skill ist für Präsentationen gedacht, die du nicht selbst gebaut hast. 
 
 Du hast eine Folie, die nicht wirkt? Dieser Skill macht daraus drei neue Ideen.
 
+**Gut zu wissen:** Sieh die drei Vorschläge als Ideensammlung. Wenn keiner ganz passt, kannst du dir die besten Elemente herauspicken und kombinieren. Prüf danach, ob Inhalt und Zahlen noch stimmen.
+
 ### Interaktive Folie erstellen
 
 Dieser Skill baut Dashboards, interaktive Zeitleisten, Animationen und alles, was sich per HTML darstellen lässt. Copilot setzt dafür ein HTML-Objekt auf die Folie. Das ist stark, wenn du ein komplexes Thema zum Anklicken aufbereiten willst.
