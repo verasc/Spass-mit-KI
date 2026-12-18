@@ -9,7 +9,7 @@ image: bilder/nachher.webp
 image_alt: "Neue SharePoint-Startseite der Website „Business“: links ein hellblauer Bereich „Ordner“ mit den Karten Kundenakten und Schulungsarchiv, rechts ein hellgrüner Bereich „Listen“ mit den Karten Kunden und Aufträge, jede Karte mit großem Symbol, kurzer Beschreibung und Pfeil"
 og_image: bilder/og-bild.jpg
 vorschau: bilder/vorschau.webp
-vorschau_alt: "Schematische Grafik: eine Startseite mit einem blauen Bereich für Ordner und einem grünen Bereich für Listen, daneben der Titel „Eigene SharePoint-Startseite mit Copilot bauen“"
+vorschau_alt: "Schematische Grafik: hinten eine volle SharePoint-Startseite mit vielen grauen Kästen, davor die aufgeräumte Version mit einem blauen Bereich für Ordner und einem grünen für Listen, daneben der Titel „Eigene SharePoint-Startseite mit Copilot bauen“"
 tags: [Copilot, SharePoint]
 workshop: ki-einstieg
 ---
