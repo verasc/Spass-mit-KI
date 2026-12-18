@@ -60,7 +60,7 @@ Aufbau:
 - In jedem Bereich die Einträge untereinander als weiße Karten mit abgerundeten Ecken und feinem Schatten.
 - Jede Karte: links ein passendes Symbol in einem runden, farbigen Feld, daneben der Name groß und fett, rechts ein dezenter Pfeil.
 - Die ganze Karte ist ein Link direkt zum Ordner oder zur Liste. Beim Darüberfahren hebt sie sich leicht an.
-- Lies die Ordner beim Öffnen der Seite live aus der Dokumentbibliothek, damit neue Ordner automatisch erscheinen.
+- Lies die Ordner beim Öffnen der Seite live aus der Dokumentbibliothek, damit neue Ordner automatisch erscheinen. Gib den Ordnern, die es jetzt schon gibt, jeweils ein passendes Symbol. Neue Ordner, die später dazukommen, bekommen automatisch ein einheitliches Ordner-Symbol.
 
 Technik und Stil:
 - Schrift: Segoe UI. Lade keine Schriften aus dem Internet.
@@ -73,6 +73,7 @@ Jeder Teil hat eine Aufgabe:
 
 - **„Nur zwei Dinge … keine weiteren Elemente“** verhindert, dass Copilot dir Begrüßungen, Bilder oder News dazubaut.
 - **„Die Listen, die auf dieser Website angelegt wurden“** sorgt dafür, dass Copilot keine versteckten Systemlisten von SharePoint mit aufnimmt.
+- **„Live auslesen“ plus einheitliches Symbol** sorgt dafür, dass neue Ordner von selbst auftauchen. Ein passendes Symbol kann Copilot nur beim Erstellen der Seite aussuchen. Neue Ordner bekommen deshalb ein Standard-Symbol. Willst du auch für sie ein eigenes, bitte Copilot später kurz darum.
 - **„Die ganze Karte ist ein Link“** macht aus der schönen Seite eine praktische. Ein Klick, und du bist im Ordner.
 - **„1366 × 768 Pixel ohne Scrollen“** sorgt dafür, dass auch auf einem kleinen Laptop alles auf einen Blick zu sehen ist.
 - **„Lade keine Schriften aus dem Internet“** ist wichtig, weil HTML-Seiten in SharePoint keine Schriften von außen laden. Willst du deine Markenschriften, nenn sie im Prompt mit Segoe UI als Ersatz. Sie erscheinen dann überall dort, wo sie auf dem Rechner installiert sind.
