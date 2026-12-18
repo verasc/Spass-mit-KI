@@ -138,7 +138,7 @@ Fertig. Wenn du jetzt auf **Start** klickst, erscheint deine neue Seite. Die alt
 - **Das Design der Website wird nicht übernommen.** Farben kommen komplett aus der HTML-Datei. Willst du deine Markenfarben, schreib die Farbcodes in den Prompt, so wie in meinem Beispiel.
 - **Eigene Schriften klappen nicht.** Bei mir ist Copilot bei Segoe UI geblieben, auch als ich Space Grotesk und Inter verlangt habe. Schriften von außen lädt die Seite nicht.
 - **Auf dem Handy kannst du HTML-Seiten nicht bearbeiten.** Anschauen geht, Ändern nur am Rechner.
-- **Neue Ordner und Listen kommen nicht von selbst dazu.** Die Seite zeigt, was es beim Erstellen gab. Legst du einen neuen Ordner oder eine neue Liste an, bittest du Copilot, die Seite zu ergänzen.
+- **Neue Ordner und Listen kommen nicht von selbst dazu.** Die Seite zeigt, was es beim Erstellen gab. Legst du einen neuen Ordner oder eine neue Liste an, bittest du Copilot, die Seite zu ergänzen. Am meisten lohnt sich die eigene Startseite deshalb, wenn deine Website schon steht und es nur wenige Hauptordner gibt, die sich selten ändern.
 
 ## Tipps, damit es klappt
 
