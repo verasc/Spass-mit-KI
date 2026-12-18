@@ -1,6 +1,6 @@
 ---
-title: "Eigene SharePoint-Startseite mit Copilot bauen"
-description: "So ersetzt du die volle SharePoint-Startseite durch eine eigene, die nur deine Ordner und Listen zeigt: mit Copilot, einer HTML-Seite und einem Prompt zum Kopieren."
+title: "Übersichtliche SharePoint-Startseite mit Copilot gestalten"
+description: "Die Standard-Startseite in SharePoint ist überladen. So gestaltest du mit Copilot eine übersichtliche Startseite mit eigenem Look, die nur Ordner und Listen zeigt."
 date: 2026-12-18
 updated: 2026-12-18
 author: Vera Schiecke
@@ -9,12 +9,12 @@ image: bilder/nachher.webp
 image_alt: "Neue SharePoint-Startseite der Website „Business“: links ein hellblauer Bereich „Ordner“ mit den Karten Kundenakten und Schulungsarchiv, rechts ein hellgrüner Bereich „Listen“ mit den Karten Kunden und Aufträge, jede Karte mit großem Symbol, kurzer Beschreibung und Pfeil"
 og_image: bilder/og-bild.jpg
 vorschau: bilder/vorschau.webp
-vorschau_alt: "Schematische Grafik: hinten eine volle SharePoint-Startseite mit vielen grauen Kästen, davor die aufgeräumte Version mit einem blauen Bereich für Ordner und einem grünen für Listen, daneben der Titel „Eigene SharePoint-Startseite mit Copilot bauen“"
+vorschau_alt: "Schematische Grafik: hinten eine volle SharePoint-Startseite mit vielen grauen Kästen, davor die aufgeräumte Version mit einem blauen Bereich für Ordner und einem grünen für Listen, daneben der Titel „Übersichtliche SharePoint-Startseite mit Copilot“"
 tags: [Copilot, SharePoint]
 workshop: ki-einstieg
 ---
 
-Mit Copilot in SharePoint ersetzt du die volle Standard-Startseite deiner Teamwebsite durch eine eigene, aufgeräumte Startseite, die nur deine Ordner und Listen zeigt. Copilot baut sie dir als HTML-Seite, du legst sie als neue Startseite fest. Hier findest du einen Prompt zum Kopieren und die drei Schritte, die du dafür brauchst.
+Die Standard-Startseite einer SharePoint-Teamwebsite zeigt viel zu viel auf einmal. Mit Copilot gestaltest du stattdessen eine übersichtliche Startseite mit eigenem Look und klarer Blickführung, die nur deine Ordner und Listen zeigt. Copilot baut sie dir als HTML-Seite, du legst sie als neue Startseite fest. Hier findest du einen Prompt zum Kopieren und die drei Schritte, die du dafür brauchst.
 
 Der Hintergrund: Jede neue Teamwebsite startet mit derselben Startseite: News mit Musterartikeln von Microsoft, ein Aktivitäten-Bereich, Quicklinks zu „Weitere Informationen über eine Teamwebsite“ und irgendwo am Rand die Dokumente. Die meisten lassen das so, weil das Umbauen von Hand mühsam ist.
 
