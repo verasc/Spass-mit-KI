@@ -60,10 +60,9 @@ Aufbau:
 - In jedem Bereich die Einträge untereinander als weiße Karten mit abgerundeten Ecken und feinem Schatten.
 - Jede Karte: links ein passendes Symbol in einem runden, farbigen Feld, daneben der Name groß und fett, rechts ein dezenter Pfeil.
 - Die ganze Karte ist ein Link direkt zum Ordner oder zur Liste. Beim Darüberfahren hebt sie sich leicht an.
-- Lies die Ordner beim Öffnen der Seite live aus der Dokumentbibliothek, damit neue Ordner automatisch erscheinen. Gib den Ordnern, die es jetzt schon gibt, jeweils ein passendes Symbol. Neue Ordner, die später dazukommen, bekommen automatisch ein einheitliches Ordner-Symbol.
 
 Technik und Stil:
-- Schrift: Segoe UI. Lade keine Schriften aus dem Internet.
+- Schrift: Segoe UI.
 - Symbole als eingebettetes SVG, alles CSS direkt in der Datei.
 - Alles muss auf einem Bildschirm mit 1366 × 768 Pixeln ohne Scrollen sichtbar sein. Bei vielen Einträgen werden die Karten kleiner.
 - Auf dem Handy die beiden Bereiche untereinander.
@@ -73,14 +72,12 @@ Jeder Teil hat eine Aufgabe:
 
 - **„Nur zwei Dinge … keine weiteren Elemente“** verhindert, dass Copilot dir Begrüßungen, Bilder oder News dazubaut.
 - **„Die Listen, die auf dieser Website angelegt wurden“** sorgt dafür, dass Copilot keine versteckten Systemlisten von SharePoint mit aufnimmt.
-- **„Live auslesen“ plus einheitliches Symbol** sorgt dafür, dass neue Ordner von selbst auftauchen. Ein passendes Symbol kann Copilot nur beim Erstellen der Seite aussuchen. Neue Ordner bekommen deshalb ein Standard-Symbol. Willst du auch für sie ein eigenes, bitte Copilot später kurz darum.
 - **„Die ganze Karte ist ein Link“** macht aus der schönen Seite eine praktische. Ein Klick, und du bist im Ordner.
 - **„1366 × 768 Pixel ohne Scrollen“** sorgt dafür, dass auch auf einem kleinen Laptop alles auf einen Blick zu sehen ist.
-- **„Lade keine Schriften aus dem Internet“** ist wichtig, weil HTML-Seiten in SharePoint keine Schriften von außen laden. Willst du deine Markenschriften, nenn sie im Prompt mit Segoe UI als Ersatz. Sie erscheinen dann überall dort, wo sie auf dem Rechner installiert sind.
 
 Heißt deine Dokumentbibliothek anders, zum Beispiel „Documents“ oder „Freigegebene Dokumente“, passe den Namen an.
 
-**Mein Beispiel:** Ich wollte es noch genauer haben, mit meinen Farben, Schriften und einer kurzen Beschreibung pro Karte. So sah mein Prompt aus:
+**Mein Beispiel:** Ich wollte es noch genauer haben, mit meinen Farben und einer kurzen Beschreibung pro Karte. So sah mein Prompt aus:
 
 ```
 Erstelle eine HTML-Seite als neue Startseite für diese Website "Business". Ziel ist ein ablenkungsfreies, aber schönes Design, das nur Ordner und Listen zeigt und die verfügbare Fläche gut nutzt. Keine Begrüßung, keine Bilder, keine weiteren Elemente.
@@ -96,7 +93,7 @@ Aufbau:
 - Die ganze Karte ist ein Link direkt zum Ordner oder zur Liste. Beim Darüberfahren hebt sie sich leicht an und der Pfeil bewegt sich ein Stück nach rechts.
 
 Technik und Stil:
-- Schriften: Überschriften und Namen in "Space Grotesk", Beschreibungen in "Inter". Falls die Schriften nicht verfügbar sind, als Ersatz Segoe UI verwenden. Lade keine Schriften aus dem Internet.
+- Schrift: Segoe UI.
 - Symbole als eingebettetes SVG.
 - Alles muss auf einem Bildschirm mit 1366 × 768 Pixeln ohne Scrollen sichtbar sein.
 - Auf dem Handy die beiden Bereiche untereinander.
@@ -138,10 +135,10 @@ Fertig. Wenn du jetzt auf **Start** klickst, erscheint deine neue Seite. Die alt
 
 ## Was du über HTML-Seiten wissen solltest
 
-- **Das Design der Website wird nicht übernommen.** Farben und Schriften kommen komplett aus der HTML-Datei. Willst du deine Markenfarben, schreib die Farbcodes in den Prompt, so wie in meinem Beispiel.
-- **Schriften und Stylesheets von außen werden nicht geladen.** Alles muss direkt in der Datei stehen.
+- **Das Design der Website wird nicht übernommen.** Farben kommen komplett aus der HTML-Datei. Willst du deine Markenfarben, schreib die Farbcodes in den Prompt, so wie in meinem Beispiel.
+- **Eigene Schriften klappen nicht.** Bei mir ist Copilot bei Segoe UI geblieben, auch als ich Space Grotesk und Inter verlangt habe. Schriften von außen lädt die Seite nicht.
 - **Auf dem Handy kannst du HTML-Seiten nicht bearbeiten.** Anschauen geht, Ändern nur am Rechner.
-- **Neue Ordner kommen automatisch dazu, neue Listen nicht.** HTML-Seiten können die Inhalte einer Dokumentbibliothek beim Öffnen live auslesen, allerdings nur die oberste Ebene. Deshalb steht das so im Prompt. Eine neue Liste erkennt die Seite dagegen nicht von selbst. Dann bittest du Copilot, die Seite zu ergänzen.
+- **Neue Ordner und Listen kommen nicht von selbst dazu.** Die Seite zeigt, was es beim Erstellen gab. Legst du einen neuen Ordner oder eine neue Liste an, bittest du Copilot, die Seite zu ergänzen.
 
 ## Tipps, damit es klappt
 
