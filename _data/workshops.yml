@@ -57,3 +57,32 @@ ki-bildgenerierung:
   button: Workshop anfragen
   mail_betreff: "Anfrage Inhouse-Workshop KI-Bildgenerierung"
   mail_text: "Hallo Vera,\n\nich interessiere mich für einen Inhouse-Workshop \"KI-Bildgenerierung\".\n\nUnternehmen:\nAnzahl Teilnehmende:\nWunschzeitraum:\n\nViele Grüße\n"
+
+ki-einstieg:
+  label: Inhouse-Workshop
+  titel: KI-Einstieg mit Copilot oder Gemini
+  unterzeile: "Der Workshop, nach dem die Lizenzen nicht mehr brachliegen."
+  text: >-
+    Wir arbeiten mit dem Tool, das bei euch tatsächlich läuft, und mit Aufgaben,
+    die bei euch tatsächlich anfallen: Mails, Protokolle, Recherche, Textentwürfe,
+    Zusammenfassungen, Exceltabellen, PowerPoint-Präsentationen. Kein Feature-Rundgang,
+    sondern Ausprobieren am eigenen Alltag.
+  themen:
+    - titel: Wie KI arbeitet
+      text: und warum sie Fehler macht
+    - titel: Gute Prompts
+      text: Prompts, die verlässlich brauchbare Ergebnisse bringen
+    - titel: Der eigene Arbeitsalltag
+      text: eigene Aufgaben aus dem Arbeitsalltag durchspielen
+    - titel: Ergebnisse prüfen
+      text: statt blind übernehmen
+  fakten:
+    - [Dauer, "nach Absprache (halber bis ganzer Tag)"]
+    - [Format, "Inhouse, vor Ort oder online"]
+    - [Tools, "Microsoft 365 Copilot oder Gemini"]
+    - [Für wen, "Teams mit und ohne Vorkenntnissen"]
+  preis: Angebot auf Anfrage
+  preis_hinweis: passend zu Teamgröße und Umfang
+  button: Workshop anfragen
+  mail_betreff: "Anfrage Inhouse-Workshop KI-Einstieg"
+  mail_text: "Hallo Vera,\n\nich interessiere mich für einen Inhouse-Workshop \"KI-Einstieg mit Copilot oder Gemini\".\n\nUnternehmen:\nAnzahl Teilnehmende:\nEingesetztes Tool:\nWunschzeitraum:\n\nViele Grüße\n"
