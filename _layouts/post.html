@@ -9,6 +9,7 @@ layout: default
     <div class="section-eyebrow">Blog</div>
     <h1 class="t-hero-claim">{{ page.title }}</h1>
     <p class="t-hero-meta">{{ site.author.name }} · <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{% include datum.html date=page.date %}</time> · {{ lesezeit }} Minuten Lesezeit</p>
+    {% include fuer-wen.html post=page art="chips" klasse="fw-chips--hero" %}
   </div>
 </section>
 
@@ -41,6 +42,7 @@ layout: default
   {%- if variante != "a" %}
   <aside class="post-sidebar" aria-label="Seitenleiste">
     <div class="sidebar-sticky">
+      {% include fuer-wen.html post=page art="box" %}
       {%- if variante == "c" %}
       <div class="sidebar-toc" role="navigation" aria-label="Inhalt">
         <div class="sidebar-title">Inhalt</div>

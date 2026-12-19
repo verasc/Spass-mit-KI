@@ -677,3 +677,35 @@
     .footer-cols { gap: 40px; }
     .footer-bottom { flex-direction: column; gap: 8px; }
   }
+
+  /* Für wen? Niveau und Lizenz */
+  .fuer-wen {
+    background: var(--white);
+    border: 2px solid rgba(58,80,224,0.18);
+    border-radius: 16px;
+    padding: 16px 18px;
+    display: flex; flex-direction: column; gap: 10px;
+  }
+  .fuer-wen .sidebar-title { margin-bottom: 0; }
+  .fw-zeile { display: flex; flex-direction: column; gap: 3px; }
+  .fw-label { font-size: 12px; color: var(--muted); }
+  .fw-wert {
+    display: flex; align-items: center; gap: 8px;
+    font-family: 'Outfit', sans-serif; font-weight: 600; font-size: 15px; line-height: 1.3; color: var(--midnight);
+  }
+  .fw-icon { flex-shrink: 0; width: 13px; height: 13px; color: var(--maj-light); }
+  .fw-chip .fw-icon { width: 11px; height: 11px; }
+  .fw-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .fw-chip {
+    display: inline-flex; align-items: center; gap: 6px;
+    padding: 4px 10px; border-radius: 999px;
+    background: var(--hell); color: var(--deep-blue);
+    font-family: 'Outfit', sans-serif; font-weight: 600; font-size: 12.5px; line-height: 1.3;
+  }
+  .fw-chips--hero { display: none; margin-top: 18px; }
+  .fw-chips--hero .fw-chip { background: rgba(255,255,255,0.12); color: var(--white); }
+  .fw-chips--hero .fw-icon { color: var(--maj-glow); }
+  @media (max-width: 1000px) {
+    .fw-chips--hero { display: flex; }
+    .post-sidebar .fuer-wen { display: none; }
+  }

@@ -11,6 +11,8 @@ og_image: bilder/og-bild.jpg
 vorschau: bilder/vorschau.webp
 vorschau_alt: "Schematische Grafik: eine Stil-Karte mit vier Referenzbildern und einer Farbpalette in Blau, Creme und Rostrot, daneben der Titel „Eigene Bildstile in Gemini“"
 tags: [Gemini, Nano Banana, Bildstile, Visual AI]
+niveau: Einstieg
+lizenz: "Kostenloses Google-Konto reicht"
 workshop: ki-bildgenerierung
 ---
 
