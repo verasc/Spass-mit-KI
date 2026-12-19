@@ -11,7 +11,7 @@ og_image: bilder/og-bild.jpg
 vorschau: bilder/vorschau.webp
 vorschau_alt: "Schematische Grafik: hinten eine volle SharePoint-Startseite mit vielen grauen Kästen, davor die aufgeräumte Version mit einem blauen Bereich für Ordner und einem grünen für Listen, daneben der Titel „Übersichtliche SharePoint-Startseite mit Copilot“"
 tags: [Copilot, SharePoint]
-niveau: Fortgeschrittene
+niveau: Fortgeschritten
 lizenz: "Copilot Premium"
 workshop: ki-einstieg
 ---
