@@ -11,7 +11,7 @@ og_image: bilder/og-bild.jpg
 vorschau: bilder/vorschau.webp
 vorschau_alt: "Schematische Grafik: eine Liste mit Copilot-Skills neben einer Folie, daneben der Titel „Copilot-Skills in PowerPoint“"
 tags: [Copilot, PowerPoint, Skills]
-niveau: Einsteiger
+niveau: Einsteigende
 lizenz: "Copilot Premium"
 workshop: copilot-powerpoint
 ---
