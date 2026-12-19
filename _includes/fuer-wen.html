@@ -6,7 +6,7 @@
 {%- assign p = include.post -%}
 {%- if p.niveau or p.lizenz -%}
 {%- capture balken -%}{%- assign stufe = 1 -%}{%- if p.niveau == "Fortgeschritten" -%}{%- assign stufe = 2 -%}{%- elsif p.niveau == "Profi" -%}{%- assign stufe = 3 -%}{%- endif -%}<svg class="fw-icon" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><rect x="0" y="12" width="6" height="12" rx="3"/><rect{% if stufe < 2 %} class="aus"{% endif %} x="9" y="6" width="6" height="18" rx="3"/><rect{% if stufe < 3 %} class="aus"{% endif %} x="18" y="0" width="6" height="24" rx="3"/></svg>{%- endcapture -%}
-{%- capture schluessel -%}<svg class="fw-icon" aria-hidden="true" width="16" height="16" viewBox="1 2 21 21" fill="currentColor"><path fill-rule="evenodd" d="M21 5.806a.5.5 0 0 1 -.04.194h-3.96v3h-3v3.928l-1.321 1.359a4.945 4.945 0 0 1 .321 1.713 5 5 0 1 1 -5-5 4.947 4.947 0 0 1 1.678.31l8.163-8.164a.5.5 0 0 1 .353-.146h2.806zM5 17.5a1.5 1.5 0 1 0 1.5-1.5 1.5 1.5 0 0 0 -1.5 1.5z"/></svg>{%- endcapture -%}
+{%- capture schluessel -%}<svg class="fw-icon" aria-hidden="true" width="16" height="16" viewBox="0.5 1.5 22 22" fill="currentColor"><path fill-rule="evenodd" stroke="currentColor" stroke-width="1.1" stroke-linejoin="round" d="M21 5.806a.5.5 0 0 1 -.04.194h-3.96v3h-3v3.928l-1.321 1.359a4.945 4.945 0 0 1 .321 1.713 5 5 0 1 1 -5-5 4.947 4.947 0 0 1 1.678.31l8.163-8.164a.5.5 0 0 1 .353-.146h2.806zM4.4 17.5a2.1 2.1 0 1 0 2.1-2.1 2.1 2.1 0 0 0 -2.1 2.1z"/></svg>{%- endcapture -%}
 {%- if include.art == "box" %}
 <div class="fuer-wen" aria-label="Für wen ist dieser Beitrag?">
   <div class="sidebar-title">Für wen?</div>
