@@ -693,11 +693,8 @@
     display: flex; align-items: center; gap: 8px;
     font-family: 'Outfit', sans-serif; font-weight: 600; font-size: 15px; line-height: 1.3; color: var(--midnight);
   }
-  .niveau-balken { display: inline-flex; gap: 3px; align-items: flex-end; flex-shrink: 0; }
-  .niveau-balken i { display: block; width: 5px; border-radius: 2px; background: rgba(58,80,224,0.22); }
-  .niveau-balken i:nth-child(1) { height: 8px; }
-  .niveau-balken i:nth-child(2) { height: 13px; }
-  .niveau-1 i:nth-child(1), .niveau-2 i { background: var(--maj-light); }
+  .fw-icon { flex-shrink: 0; color: var(--maj-light); }
+  .fw-chip .fw-icon { width: 14px; height: 14px; }
   .fw-chips { display: flex; flex-wrap: wrap; gap: 8px; }
   .fw-chip {
     display: inline-flex; align-items: center; gap: 6px;
@@ -707,8 +704,7 @@
   }
   .fw-chips--hero { display: none; margin-top: 18px; }
   .fw-chips--hero .fw-chip { background: rgba(255,255,255,0.12); color: var(--white); }
-  .fw-chips--hero .niveau-balken i { background: rgba(255,255,255,0.3); }
-  .fw-chips--hero .niveau-1 i:nth-child(1), .fw-chips--hero .niveau-2 i { background: var(--maj-glow); }
+  .fw-chips--hero .fw-icon { color: var(--maj-glow); }
   @media (max-width: 1000px) {
     .fw-chips--hero { display: flex; }
     .post-sidebar .fuer-wen { display: none; }
