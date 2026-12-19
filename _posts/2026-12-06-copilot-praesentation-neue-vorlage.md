@@ -11,6 +11,8 @@ og_image: bilder/og-bild.jpg
 vorschau: bilder/vorschau.webp
 vorschau_alt: "Schematische Grafik: eine alte, helle Folie und darüber dieselbe Folie im neuen, dunklen Design, daneben der Titel „Alte Folien ins neue Design“"
 tags: [Copilot, PowerPoint, Markenkit, Vorlagen]
+niveau: Einsteiger
+lizenz: "Copilot Premium"
 workshop: copilot-powerpoint
 ---
 

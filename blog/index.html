@@ -25,6 +25,7 @@ description: "Praxisnahe Artikel von Vera Schiecke zu Microsoft 365 Copilot, Gem
         {%- endif %}
         <div class="blog-card-body">
           <time class="blog-card-date" datetime="{{ post.date | date: '%Y-%m-%d' }}">{% include datum.html date=post.date %}</time>
+          {% include fuer-wen.html post=post art="chips" %}
           <h2 class="blog-card-title">{{ post.title }}</h2>
           <p class="blog-card-text">{{ post.description }}</p>
           <span class="blog-card-more">Weiterlesen →</span>

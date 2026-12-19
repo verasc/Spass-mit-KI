@@ -1,0 +1,27 @@
+{%- comment -%}
+  Niveau und Lizenz eines Beitrags. Aufruf: {% include fuer-wen.html post=page art="box|chips" %}
+  Front Matter: niveau: Einsteiger | Fortgeschrittene
+                lizenz: Copilot Premium | Copilot Basic | Kostenloses Google-Konto reicht
+{%- endcomment -%}
+{%- assign p = include.post -%}
+{%- if p.niveau or p.lizenz -%}
+{%- assign stufe = 1 -%}{%- if p.niveau == "Fortgeschrittene" -%}{%- assign stufe = 2 -%}{%- endif -%}
+{%- capture balken -%}<span class="niveau-balken niveau-{{ stufe }}" aria-hidden="true"><i></i><i></i></span>{%- endcapture -%}
+{%- capture schluessel -%}<svg class="lizenz-icon" aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M16 7l3 3M14 9l2 2"/></svg>{%- endcapture -%}
+{%- if include.art == "box" %}
+<div class="fuer-wen" aria-label="Für wen ist dieser Beitrag?">
+  <div class="sidebar-title">Für wen?</div>
+  {%- if p.niveau %}
+  <div class="fw-zeile"><span class="fw-label">Niveau</span><span class="fw-wert">{{ balken }}{{ p.niveau }}</span></div>
+  {%- endif %}
+  {%- if p.lizenz %}
+  <div class="fw-zeile"><span class="fw-label">Lizenz</span><span class="fw-wert">{{ schluessel }}{{ p.lizenz }}</span></div>
+  {%- endif %}
+</div>
+{%- else %}
+<div class="fw-chips{% if include.klasse %} {{ include.klasse }}{% endif %}">
+  {%- if p.niveau %}<span class="fw-chip">{{ balken }}{{ p.niveau }}</span>{% endif %}
+  {%- if p.lizenz %}<span class="fw-chip fw-chip--lizenz">{{ schluessel }}{{ p.lizenz }}</span>{% endif %}
+</div>
+{%- endif %}
+{%- endif -%}
